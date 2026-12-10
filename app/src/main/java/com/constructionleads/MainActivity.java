@@ -1,5 +1,6 @@
 package com.constructionleads;
 
+import android.app.Activity;
 import android.app.AlertDialog;
 import android.graphics.Color;
 import android.graphics.Typeface;
@@ -17,12 +18,11 @@ import android.widget.ScrollView;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
-import androidx.appcompat.app.AppCompatActivity;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends Activity {
     private static final int NAVY = Color.rgb(23, 42, 58);
     private static final int ORANGE = Color.rgb(217, 119, 6);
     private static final int INK = Color.rgb(35, 48, 58);
